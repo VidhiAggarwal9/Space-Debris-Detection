@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 12
+names: ['- Space debris - 2024-06-26 9-51pm', '10', '4', '5', '6', '7', '8', '9', 'License- CC BY 4.0', 'Provided by a Roboflow user', 'debris', 'https-universe.roboflow.com-woah-noah-space-debris-mugw2']
+
+roboflow:
+  workspace: space-debrisw
+  project: space-debris-1
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/space-debrisw/space-debris-1/dataset/2
